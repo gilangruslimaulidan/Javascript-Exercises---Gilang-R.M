@@ -1,15 +1,15 @@
-const input = require('prompt-sync')({ sigint: true });
+const prompt = require('prompt-sync')({ sigint: true });
 
-let totalDetik = Number(input("Masukkan waktu dalam detik: "));
+let detik = Number(prompt("Masukkan waktu dalam detik: "));
 
-let jumlahHari = Math.floor(totalDetik / 86400);
-totalDetik %= 86400;
+let jumlahHari = Math.floor(detik / 86400);
+detik %= 86400;
 
-let jumlahJam = Math.floor(totalDetik / 3600);
-totalDetik %= 3600;
+let jumlahJam = Math.floor(detik / 3600);
+detik %= 3600;
 
-let jumlahMenit = Math.floor(totalDetik / 60);
-let jumlahDetik = totalDetik % 60;
+let jumlahMenit = Math.floor(detik / 60);
+let jumlahDetik = detik % 60;
 
 console.log("\nhasil konversi");
 console.log(`Hari   : ${jumlahHari}`);

@@ -4,15 +4,15 @@ let jam = parseInt(prompt("Masukan jam: "));
 let menit = parseInt(prompt("Masukan menit: "));
 let detik = parseInt(prompt("Masukan detik: "));
 
-detik++;
+detik += 1;
 
 if (detik === 60) {
     detik = 0;
-    menit++;
+    menit += 1;
 
     if (menit === 60) {
         menit = 0;
-        jam++;
+        jam += 1;
 
         if (jam === 24) {
             jam = 0;
@@ -20,4 +20,4 @@ if (detik === 60) {
     }
 }
 
-console.log(jam + ":" + menit + ":" + detik);
+console.log(`${jam}:${menit}:${detik}`);

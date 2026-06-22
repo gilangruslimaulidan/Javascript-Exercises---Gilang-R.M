@@ -8,9 +8,9 @@ let tglAkhir = parseInt(prompt("Masukkan tanggal akhir : "));
 let blnAkhir = parseInt(prompt("Masukkan bulan akhir : "));
 let thnAkhir = parseInt(prompt("Masukkan tahun akhir : "));
 
-let jumlahHariAwal = (thnAwal * 365) + (blnAwal * 30) + tglAwal; cls
-let jumlahHariAkhir = (thnAkhir * 365) + (blnAkhir * 30) + tglAkhir;
+let totalAwal = thnAwal * 365 + blnAwal * 30 + tglAwal;
+let totalAkhir = thnAkhir * 365 + blnAkhir * 30 + tglAkhir;
 
-let hasil = jumlahHariAkhir - jumlahHariAwal;
+let hasil = totalAkhir - totalAwal;
 
 console.log("Jumlah selisih hari adalah", hasil, "hari");

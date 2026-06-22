@@ -2,9 +2,6 @@ const prompt = require("prompt-sync")();
 
 let pixel = parseInt(prompt("Masukkan nilai pixel: "));
 
-if (pixel > 255)
-    pixel = 255;
-else if (pixel < 0)
-    pixel = 0;
+pixel = Math.min(255, Math.max(0, pixel));
 
 console.log("Nilai clipping =", pixel);

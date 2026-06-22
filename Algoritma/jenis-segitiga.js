@@ -4,12 +4,12 @@ let a = parseInt(prompt("sisi a: "));
 let b = parseInt(prompt("sisi b: "));
 let c = parseInt(prompt("sisi c: "));
 
-let jumlah = a * a + b * b;
-let terbesar = c * c;
+let kuadratAB = a ** 2 + b ** 2;
+let kuadratC = c ** 2;
 
-if (jumlah === terbesar) {
+if (kuadratAB === kuadratC) {
     console.log("Segitiga siku-siku");
-} else if (jumlah > terbesar) {
+} else if (kuadratAB > kuadratC) {
     console.log("segitiga Lancip");
 } else {
     console.log("Segitiga Tumpul");
